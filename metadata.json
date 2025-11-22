@@ -1,0 +1,5 @@
+{
+  "name": "Jailbreak Genome Arena",
+  "description": "A self-evolving, game-theoretic adversarial benchmark platform for mapping LLM vulnerabilities and stress-testing safety boundaries.",
+  "requestFramePermissions": []
+}
